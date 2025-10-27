@@ -1,0 +1,1 @@
+As seen by the code, most of the code has # before each line, this was done while creating and executing the program to ensure each part of the code worked individually and ensured each task that I have to complete during the workshop was completed correctly. 
